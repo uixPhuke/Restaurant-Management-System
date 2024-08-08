@@ -1,4 +1,4 @@
-<!-- choose-table.php -->
+[-<!-- choose-table.php -->
 <?php
 
 if (isset($_POST['reservation'])) {

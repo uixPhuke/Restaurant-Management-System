@@ -33,14 +33,14 @@
 									<a href="person-table-add.php">
 										<span class="pull-right label label-primary">Add</span>
 										<i class="fa fa-plus-square" aria-hidden="true"></i>
-										<span>Add New Table</span>
+										<span>Add New ROOM</span>
 									</a>
 								</li>
 								<li>
 									<a href="person-table-list.php">
 										<span class="pull-right label label-info">List</span>
 										<i class="fas fa-list-ul" aria-hidden="true"></i>
-										<span>List of Available Tables</span>
+										<span>List of Available ROOM</span>
 									</a>
 								</li>
 							</ul>
@@ -58,14 +58,14 @@
 									<a href="menu-add.php">
 										<span class="pull-right label label-primary">Add</span>
 										<i class="fa fa-plus-square" aria-hidden="true"></i>
-										<span>Add New Product</span>
+										<span>Add New ROOM</span>
 									</a>
 								</li>
 								<li>
 									<a href="menu-list.php">
 										<span class="pull-right label label-info">List</span>
 										<i class="fas fa-list-ul" aria-hidden="true"></i>
-										<span>Liste of Available Dishes</span>
+										<span>Liste of Available ROOM</span>
 									</a>
 								</li>
 							</ul>
@@ -95,8 +95,8 @@
 		</div>
 	</div>
 	<div class="logo-bookeat" id="logo-bookeat">
-		<span class="text-1">UiX R R</span>
-		<span class="text-2">© 2023</span>
+		<span class="text-1">URBAN RENTALS</span>
+		<span class="text-2">© 2024</span>
 	</div>
 </aside>
 
